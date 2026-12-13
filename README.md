@@ -138,7 +138,7 @@ There is no backend. Every form (`enrollRD()`, `submitForm()`, `submitPartnerFor
 
 1. Read and validate field values client-side
 2. Build a formatted, emoji-labelled bilingual (EN/HI) message string
-3. `encodeURIComponent()` the message and open `https://wa.me/917233023547?text=...`
+3. `encodeURIComponent()` the message and open `https://wa.me/917309643294?text=...`
 4. Show a success toast
 
 Nothing is stored server-side — the WhatsApp conversation *is* the CRM record.
@@ -198,7 +198,7 @@ One-time setup that covers every major engine:
 | | |
 |---|---|
 | Legal status | MSME Registered loan services firm |
-| Phone / WhatsApp | +91 7233023547 · +91 6306864182 |
+| Phone / WhatsApp | +91 730964394 · +91 6306864182 |
 | Email | pratishthafinance@gmail.com |
 | Address | Dhanna Nayak, Partawal, Maharajganj, Uttar Pradesh 273301 |
 | Hours | Mon–Sat, 9:00 AM – 7:00 PM |
